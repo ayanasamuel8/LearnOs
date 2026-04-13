@@ -1,0 +1,42 @@
+final mockNotificationsJson = <Map<String, dynamic>>[
+  {
+    'id': 'notif_1',
+    'title': 'New lesson available',
+    'body': "Chapter 6 'Advanced State' is now live in Advanced Flutter Dev",
+    'type': 'lesson',
+    'timestampOffset': -2,
+    'isRead': false,
+  },
+  {
+    'id': 'notif_2',
+    'title': 'Quiz due in 24h',
+    'body': "Complete 'Chapter 5 Quiz' before it expires",
+    'type': 'quiz',
+    'timestampOffset': -60,
+    'isRead': false,
+  },
+  {
+    'id': 'notif_3',
+    'title': 'Certificate earned! 🎉',
+    'body': "You've completed 'React Mastery' — view your certificate",
+    'type': 'certificate',
+    'timestampOffset': -180,
+    'isRead': true,
+  },
+  {
+    'id': 'notif_4',
+    'title': 'Instructor replied',
+    'body': 'John Doe answered your Q&A question about BLoC streams',
+    'type': 'reply',
+    'timestampOffset': -1440,
+    'isRead': true,
+  },
+  {
+    'id': 'notif_5',
+    'title': 'Live session starting soon',
+    'body': "'Advanced Flutter Q&A' with John starts in 30 min",
+    'type': 'live',
+    'timestampOffset': -1590,
+    'isRead': true,
+  },
+];
